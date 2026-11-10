@@ -34,7 +34,7 @@ For runnable code demonstrating the same patterns, see my public repos linked be
 - **Infrastructure as Code** — Terraform for the full estate (VPC, compute, storage,
   IAM, secrets, backups, budget alarms), reproducible from `terraform apply`.
 - **Secure by default** — secrets in SSM Parameter Store (never in code/metadata),
-  least-privilege IAM, encrypted storage, restricted network access, GDPR-aware EU hosting.
+  least-privilege IAM, encrypted storage, restricted network access, EU-region hosting with explicit data-residency considerations.
 - **Operations** — persistent data separated from disposable compute, automated
   backups with retention, continuous deployment, and hands-on incident debugging on
   live systems (TLS/ACME failures, an ORM enum regression).

@@ -55,7 +55,7 @@ SSM SecureString parameters, and a budget alarm.
 | **Caddy as reverse proxy** | Automatic Let's Encrypt TLS + HTTPS redirect with almost no config — right call for a one-box deploy. |
 | **Daily `pg_dump` → S3 with retention** (systemd timer) | Cheap, restorable off-box backups; retention keeps cost bounded. |
 | **Continuous deployment via a systemd timer** | The host polls `main`, pulls, and rebuilds — new commits go live with zero manual steps, no data loss. |
-| **Least-privilege IAM + EU-region hosting** | Instance can reach only the SSM paths and the backup bucket it needs; EU hosting for GDPR. |
+| **Least-privilege IAM + EU-region hosting** | Instance can reach only the SSM paths and the backup bucket it needs; EU hosting supports data-residency requirements; location alone does not establish regulatory compliance. |
 
 ## My role
 
