@@ -21,3 +21,4 @@ Commands and examples are diagnostic guidance, not an automated deployment.
 - [Serialize deployment jobs](deployment-serialization.md) — Two merges can deploy to the same environment at once.
 - [OIDC deployment identity review](oidc-deploy.md) — A workflow obtains temporary cloud credentials.
 - [Image identity at deployment](image-provenance.md) — A release needs to be traceable to its tested container.
+- [Pending Pod diagnosis](kubernetes-pending.md) — A new Pod cannot be scheduled or initialized.
