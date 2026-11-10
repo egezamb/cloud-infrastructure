@@ -56,6 +56,15 @@ For runnable code demonstrating the same patterns, see my public repos linked be
 and troubleshooting. They are reference guidance, separate from the historical
 case studies above.
 
+## Validate documentation
+
+Run `python3 scripts/check_docs.py` and
+`python3 -m unittest discover -s scripts -p 'test_*.py'` with Python 3.10+.
+The offline check verifies local inline-link file targets, balanced code fences,
+final newlines and trailing whitespace. It skips code examples and hidden
+directories. It does not validate anchors, reference-style links, external URLs,
+or the operational behavior of the illustrative infrastructure snippets.
+
 ## About
 
 Ege Zambelli — junior Cloud / DevOps engineer, Wrocław. Freelance AWS/Azure work
