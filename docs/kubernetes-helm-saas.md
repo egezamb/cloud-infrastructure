@@ -43,7 +43,7 @@ Deploying the platform is one `helm upgrade --install`.
 |---|---|
 | **One Helm chart for every service** | All services deploy from the *same* templates and helpers — no copy-pasted YAML. |
 | **Images tagged by commit SHA** (not `latest`) | Commit tags identify source, but tags can be overwritten. Record or pin the image digest to identify the exact artifact; schema compatibility still constrains rollback. |
-| **Resource requests/limits from values** | Requests/limits keep one service from starving the node. |
+| **Resource requests/limits from values** | Requests guide scheduling; CPU limits may throttle, and memory limits may cause OOM termination. Tune from measurements and leave node headroom. |
 | **Config split: ConfigMap vs Secret** | Non-secret settings are visible/reviewable; secrets are injected separately and never committed. |
 | **One Ingress for the platform** | Single entry point: `/api` goes to the API, everything else to the web app. |
 
@@ -93,11 +93,14 @@ spec:
         - name: {{ .Values.service.name }}
           image: "{{ .Values.image.repository }}:{{ .Values.image.tag }}"
           resources:
-            requests: { cpu: "100m", memory: "128Mi" }
-            limits:   { cpu: "500m", memory: "512Mi" }
+            {{- toYaml .Values.service.resources | nindent 12 }}
           envFrom:
             - configMapRef: { name: {{ include "app.fullname" . }}-config }
             - secretRef:    { name: {{ include "app.fullname" . }}-secret }
 ```
+
+Supply `service.resources.requests` and `service.resources.limits` in values.
+The example omits application-specific probes; add readiness and startup checks
+before using a workload like this in production.
 
 *(Names, values, and limits are generic examples.)*
