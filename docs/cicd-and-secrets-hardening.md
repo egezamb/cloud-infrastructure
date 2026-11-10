@@ -30,7 +30,7 @@ the container host. Two guardrails matter:
 - **Access tokens encrypted at rest** — long-lived third-party tokens were being
   stored in plaintext. I added transparent **AES-256-GCM** encryption at the
   persistence boundary (authenticated, versioned, rotatable), so the rest of the
-  app is unchanged and the database never holds plaintext tokens.
+  app interface is unchanged. Existing plaintext rows remain until rewritten or explicitly migrated; old backups may retain them too.
 - **Unguessable session IDs** — session identifiers (the bearer credential
   guarding a live token) were generated with a non-cryptographic RNG. I switched
   to a **CSPRNG** (256-bit), and set the session cookie to `Secure` + `HttpOnly`
@@ -42,7 +42,7 @@ the container host. Two guardrails matter:
 |---|---|
 | **CI gates before merge** | A broken `main` blocks everyone; cheap checks prevent expensive incidents. |
 | **Deploy skips (not fails) without its secret** | The pipeline is safe to merge before Ops finishes wiring credentials. |
-| **Encrypt tokens at the persistence layer** | Transparent to all callers; legacy plaintext rows re-encrypt on next write — no migration, no risk. |
+| **Encrypt tokens at the persistence layer** | Transparent to all callers; legacy rows re-encrypt on next write; an inventory and explicit migration are needed to eliminate untouched plaintext rows. |
 | **CSPRNG for session IDs** | The ID protects a live access token; guessable IDs = account takeover. |
 
 ## Outcome
@@ -60,7 +60,7 @@ liability. All changes shipped through reviewed PRs with green CI.
 
 ### Illustrative snippet — encrypt-at-rest (pattern, not the real module)
 
-Authenticated, versioned, and self-describing so it's rotatable:
+Authenticated and format-versioned. Key rotation additionally needs a key identifier, an old-key retention policy and a migration procedure; this simplified example does not implement those pieces:
 
 ```ts
 import { createCipheriv, createDecipheriv, randomBytes } from "crypto";
