@@ -79,7 +79,15 @@ metadata:
   name: {{ include "app.fullname" . }}-{{ .Values.service.name }}
 spec:
   replicas: {{ .Values.service.replicas }}
+  selector:
+    matchLabels:
+      app.kubernetes.io/instance: {{ .Release.Name | quote }}
+      app.kubernetes.io/component: {{ .Values.service.name | quote }}
   template:
+    metadata:
+      labels:
+        app.kubernetes.io/instance: {{ .Release.Name | quote }}
+        app.kubernetes.io/component: {{ .Values.service.name | quote }}
     spec:
       containers:
         - name: {{ .Values.service.name }}
