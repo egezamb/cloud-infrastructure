@@ -1,0 +1,24 @@
+name: Documentation
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  docs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Validate documentation
+        run: python3 scripts/check_docs.py
+      - name: Test the validator
+        run: python3 -m unittest discover -s scripts -p 'test_*.py'
+      - name: Check whitespace
+        run: git show --format= --check HEAD
