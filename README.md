@@ -50,6 +50,12 @@ For runnable code demonstrating the same patterns, see my public repos linked be
 | [openarchiver-helm](https://github.com/egezamb/openarchiver-helm) | Helm chart published as a signed OCI artifact, with install and upgrade tests in CI |
 | [helmbulance](https://github.com/egezamb/helmbulance) | Go CLI that tests Helm charts on a throwaway kind cluster (co-created) |
 
+## Operations reference
+
+[Operational procedures](docs/operations/README.md) cover recovery, deployment
+and troubleshooting. They are reference guidance, separate from the historical
+case studies above.
+
 ## About
 
 Ege Zambelli — junior Cloud / DevOps engineer, Wrocław. Freelance AWS/Azure work

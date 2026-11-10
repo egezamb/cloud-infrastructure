@@ -1,0 +1,10 @@
+# Operations reference
+
+These are proposed reference procedures for the architectures in the case studies.
+They are not additional claims of client work or executed production drills.
+Adapt account, versions, permissions and recovery objectives before use.
+Commands and examples are diagnostic guidance, not an automated deployment.
+
+## Procedures
+
+- [Incident triage](incident-triage.md) — An alert or user report indicates the service is unavailable.
