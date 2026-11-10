@@ -50,7 +50,7 @@ SSM SecureString parameters, and a budget alarm.
 
 | Decision | Why |
 |---|---|
-| **Database on a separate persistent EBS volume**, not the instance disk | Redeploying / replacing the instance never loses data. Compute is disposable; data is not. |
+| **Database on a separate persistent EBS volume**, not the instance disk | A separately managed volume can survive instance replacement. Reattachment, deletion settings, availability-zone placement and tested backups still matter. |
 | **Secrets in SSM Parameter Store (SecureString)**, fetched at boot | Never in the repo, never in EC2 user-data/metadata. Rotatable without a code change. |
 | **Caddy as reverse proxy** | Automatic Let's Encrypt TLS + HTTPS redirect with almost no config — right call for a one-box deploy. |
 | **Daily `pg_dump` → S3 with retention** (systemd timer) | Cheap, restorable off-box backups; retention keeps cost bounded. |
@@ -71,7 +71,7 @@ SSM SecureString parameters, and a budget alarm.
 
 A service on a custom domain with automatic HTTPS, running at roughly the
 cost of a single small instance, with **daily off-box backups** and
-**zero-touch deploys**. Data survives instance replacement by design.
+**zero-touch deploys**. The separate volume is intended to survive instance replacement; recovery still requires a valid mount and database startup checks. It does not protect against volume deletion or an availability-zone outage.
 
 ## Tech
 
