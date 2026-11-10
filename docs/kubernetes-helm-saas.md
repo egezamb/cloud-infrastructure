@@ -42,7 +42,7 @@ Deploying the platform is one `helm upgrade --install`.
 | Decision | Why |
 |---|---|
 | **One Helm chart for every service** | All services deploy from the *same* templates and helpers — no copy-pasted YAML. |
-| **Images tagged by commit SHA** (not `latest`) | Every deploy is traceable to an exact commit; rollbacks are deterministic. |
+| **Images tagged by commit SHA** (not `latest`) | Commit tags identify source, but tags can be overwritten. Record or pin the image digest to identify the exact artifact; schema compatibility still constrains rollback. |
 | **Resource requests/limits from values** | Requests/limits keep one service from starving the node. |
 | **Config split: ConfigMap vs Secret** | Non-secret settings are visible/reviewable; secrets are injected separately and never committed. |
 | **One Ingress for the platform** | Single entry point: `/api` goes to the API, everything else to the web app. |
