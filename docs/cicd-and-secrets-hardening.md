@@ -22,7 +22,9 @@ Merging to `main` triggers a deploy job that builds and ships the new version to
 the container host. Two guardrails matter:
 - **Skip-safe:** if the deploy credential isn't configured yet, the job **warns
   and skips** instead of failing red — so the pipeline never blocks the team
-  before infra is wired up.
+  before infra is wired up. A skipped deployment is not a successful release:
+  production promotion should require configured credentials and a post-deploy
+  health check, with the skip visible in the deployment summary.
 - **Concurrency + path filters:** deploys never overlap, and only deploy-relevant
   changes trigger one.
 
