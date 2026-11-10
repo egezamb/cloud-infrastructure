@@ -20,3 +20,4 @@ Commands and examples are diagnostic guidance, not an automated deployment.
 - [Application rollback decision](deploy-rollback.md) — A new application revision breaks a user workflow.
 - [Serialize deployment jobs](deployment-serialization.md) — Two merges can deploy to the same environment at once.
 - [OIDC deployment identity review](oidc-deploy.md) — A workflow obtains temporary cloud credentials.
+- [Image identity at deployment](image-provenance.md) — A release needs to be traceable to its tested container.
