@@ -82,6 +82,11 @@ cost of a single small instance, with **daily off-box backups** and
 
 ### Illustrative snippet — secrets via SSM (pattern, not the real config)
 
+The following pattern stores secret values in Terraform state as well as SSM.
+Marking an input sensitive hides normal CLI output; it does not remove the value
+from state or saved plans. Restrict access to both, encrypt the backend, and do
+not publish plan artifacts. See [Terraform sensitive data](https://developer.hashicorp.com/terraform/language/manage-sensitive-data).
+
 Secrets are generated in Terraform and stored as SSM SecureStrings; the instance
 reads them at boot instead of ever putting them in code or metadata:
 
