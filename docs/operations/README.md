@@ -12,3 +12,4 @@ Commands and examples are diagnostic guidance, not an automated deployment.
 - [Backup freshness monitoring](backup-freshness.md) — The backup job reports success but recoverability is uncertain.
 - [Missing database volume mount](ebs-mount.md) — A replacement host starts while the persistent volume is unavailable.
 - [Host disk and inode pressure](disk-pressure.md) — Writes fail or the host reports low disk space.
+- [TLS renewal failure](tls-renewal.md) — The certificate approaches expiry or HTTPS negotiation fails.
