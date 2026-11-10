@@ -16,3 +16,4 @@ Commands and examples are diagnostic guidance, not an automated deployment.
 - [DNS cutover checks](dns-cutover.md) — Traffic needs to move to a replacement endpoint.
 - [SSM parameter access diagnosis](ssm-access.md) — An application cannot retrieve its configuration at startup.
 - [Terraform plan review](terraform-plan.md) — An infrastructure change is ready for review.
+- [Terraform state lock contention](terraform-lock.md) — A plan or apply cannot obtain the state lock.
