@@ -25,3 +25,4 @@ Commands and examples are diagnostic guidance, not an automated deployment.
 - [Probe design review](kubernetes-probes.md) — Restarts increase during dependency slowness or startup.
 - [PVC recovery checks](kubernetes-pvc.md) — A stateful workload cannot mount or reuse its volume.
 - [Helm upgrade preflight](helm-upgrade.md) — A chart revision is about to replace a running release.
+- [Credential rotation coordination](secret-rotation.md) — A database or service credential must change.
