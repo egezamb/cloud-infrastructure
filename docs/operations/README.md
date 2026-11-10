@@ -8,3 +8,4 @@ Commands and examples are diagnostic guidance, not an automated deployment.
 ## Procedures
 
 - [Incident triage](incident-triage.md) — An alert or user report indicates the service is unavailable.
+- [PostgreSQL logical restore drill](postgres-restore.md) — A scheduled recovery drill must prove a dump can be used.
