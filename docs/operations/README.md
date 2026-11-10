@@ -23,3 +23,4 @@ Commands and examples are diagnostic guidance, not an automated deployment.
 - [Image identity at deployment](image-provenance.md) — A release needs to be traceable to its tested container.
 - [Pending Pod diagnosis](kubernetes-pending.md) — A new Pod cannot be scheduled or initialized.
 - [Probe design review](kubernetes-probes.md) — Restarts increase during dependency slowness or startup.
+- [PVC recovery checks](kubernetes-pvc.md) — A stateful workload cannot mount or reuse its volume.
