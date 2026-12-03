@@ -46,3 +46,4 @@ Commands and examples are diagnostic guidance, not an automated deployment.
 - [Workflow dependency pinning](actions-pinning.md) — A GitHub Actions workflow uses third-party actions.
 - [Alarm review](cloudwatch-alarms.md) — An alarm fires too often, never fires, or stays in insufficient data.
 - [Unexpected cost increase](cost-anomaly.md) — The monthly bill or a cost anomaly alert shows an unexpected increase.
+- [Image vulnerability triage](image-vulnerabilities.md) — An image scan reports new vulnerabilities.
