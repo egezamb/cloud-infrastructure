@@ -44,3 +44,4 @@ Commands and examples are diagnostic guidance, not an automated deployment.
 - [Provider version upgrade](terraform-providers.md) — A Terraform provider needs a new major or minor version.
 - [Leaked credential response](leaked-credential.md) — A credential appears in a commit, log, ticket or chat.
 - [Workflow dependency pinning](actions-pinning.md) — A GitHub Actions workflow uses third-party actions.
+- [Alarm review](cloudwatch-alarms.md) — An alarm fires too often, never fires, or stays in insufficient data.
