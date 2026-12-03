@@ -41,3 +41,4 @@ Commands and examples are diagnostic guidance, not an automated deployment.
 - [Network policy change review](kubernetes-networkpolicy.md) — A new or changed NetworkPolicy is about to apply to a namespace.
 - [Stuck Helm release](helm-stuck-release.md) — A release is left in pending-install, pending-upgrade or failed state.
 - [Terraform drift detection](terraform-drift.md) — Infrastructure may have been changed outside Terraform.
+- [Provider version upgrade](terraform-providers.md) — A Terraform provider needs a new major or minor version.
