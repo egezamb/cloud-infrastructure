@@ -34,3 +34,4 @@ Commands and examples are diagnostic guidance, not an automated deployment.
 - [Image pull failure](ecr-pull.md) — A task or Pod cannot pull its container image from ECR.
 - [CrashLoopBackOff diagnosis](kubernetes-crashloop.md) — A container restarts repeatedly and the Pod shows CrashLoopBackOff.
 - [Container memory limits](kubernetes-oom.md) — A container is terminated with reason OOMKilled.
+- [Node drain for maintenance](kubernetes-drain.md) — A node must be emptied before an upgrade or replacement.
