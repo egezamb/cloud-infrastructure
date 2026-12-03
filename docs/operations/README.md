@@ -40,3 +40,4 @@ Commands and examples are diagnostic guidance, not an automated deployment.
 - [Service without endpoints](kubernetes-service.md) — Requests to a Service fail although its Pods are running.
 - [Network policy change review](kubernetes-networkpolicy.md) — A new or changed NetworkPolicy is about to apply to a namespace.
 - [Stuck Helm release](helm-stuck-release.md) — A release is left in pending-install, pending-upgrade or failed state.
+- [Terraform drift detection](terraform-drift.md) — Infrastructure may have been changed outside Terraform.
