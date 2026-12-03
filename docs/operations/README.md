@@ -38,3 +38,4 @@ Commands and examples are diagnostic guidance, not an automated deployment.
 - [Pod disruption budget review](kubernetes-pdb.md) — A drain or rollout waits because a disruption budget allows no eviction.
 - [Autoscaler not scaling](kubernetes-hpa.md) — Load rises but the HorizontalPodAutoscaler does not add replicas.
 - [Service without endpoints](kubernetes-service.md) — Requests to a Service fail although its Pods are running.
+- [Network policy change review](kubernetes-networkpolicy.md) — A new or changed NetworkPolicy is about to apply to a namespace.
