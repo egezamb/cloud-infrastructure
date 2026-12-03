@@ -43,3 +43,4 @@ Commands and examples are diagnostic guidance, not an automated deployment.
 - [Terraform drift detection](terraform-drift.md) — Infrastructure may have been changed outside Terraform.
 - [Provider version upgrade](terraform-providers.md) — A Terraform provider needs a new major or minor version.
 - [Leaked credential response](leaked-credential.md) — A credential appears in a commit, log, ticket or chat.
+- [Workflow dependency pinning](actions-pinning.md) — A GitHub Actions workflow uses third-party actions.
