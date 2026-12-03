@@ -42,3 +42,4 @@ Commands and examples are diagnostic guidance, not an automated deployment.
 - [Stuck Helm release](helm-stuck-release.md) — A release is left in pending-install, pending-upgrade or failed state.
 - [Terraform drift detection](terraform-drift.md) — Infrastructure may have been changed outside Terraform.
 - [Provider version upgrade](terraform-providers.md) — A Terraform provider needs a new major or minor version.
+- [Leaked credential response](leaked-credential.md) — A credential appears in a commit, log, ticket or chat.
