@@ -28,3 +28,4 @@ Commands and examples are diagnostic guidance, not an automated deployment.
 - [Credential rotation coordination](secret-rotation.md) — A database or service credential must change.
 - [Post-incident review template](incident-review.md) — Service has recovered and follow-up work needs owners.
 - [ECS task start failure](ecs-task-start.md) — A new ECS task stops before it reaches a running, healthy state.
+- [Load balancer 5xx diagnosis](alb-5xx.md) — The Application Load Balancer returns 502, 503 or 504 responses.
