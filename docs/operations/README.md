@@ -33,3 +33,4 @@ Commands and examples are diagnostic guidance, not an automated deployment.
 - [PostgreSQL connection exhaustion](postgres-connections.md) — Clients fail with too many connections or wait for a connection.
 - [Image pull failure](ecr-pull.md) — A task or Pod cannot pull its container image from ECR.
 - [CrashLoopBackOff diagnosis](kubernetes-crashloop.md) — A container restarts repeatedly and the Pod shows CrashLoopBackOff.
+- [Container memory limits](kubernetes-oom.md) — A container is terminated with reason OOMKilled.
