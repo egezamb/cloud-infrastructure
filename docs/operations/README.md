@@ -30,3 +30,4 @@ Commands and examples are diagnostic guidance, not an automated deployment.
 - [ECS task start failure](ecs-task-start.md) — A new ECS task stops before it reaches a running, healthy state.
 - [Load balancer 5xx diagnosis](alb-5xx.md) — The Application Load Balancer returns 502, 503 or 504 responses.
 - [RDS storage pressure](rds-storage.md) — Free storage on the database instance keeps falling.
+- [PostgreSQL connection exhaustion](postgres-connections.md) — Clients fail with too many connections or wait for a connection.
